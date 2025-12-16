@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/the-recording/static/css/main.c8c052b6.css",
+    "main.js": "/the-recording/static/js/main.cbded06a.js",
+    "static/js/453.6755d869.chunk.js": "/the-recording/static/js/453.6755d869.chunk.js",
+    "static/media/Diane.mp3": "/the-recording/static/media/Diane.dc5e71053bc6025ab0c0.mp3",
+    "index.html": "/the-recording/index.html",
+    "main.c8c052b6.css.map": "/the-recording/static/css/main.c8c052b6.css.map",
+    "main.cbded06a.js.map": "/the-recording/static/js/main.cbded06a.js.map",
+    "453.6755d869.chunk.js.map": "/the-recording/static/js/453.6755d869.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c8c052b6.css",
+    "static/js/main.cbded06a.js"
+  ]
+}
